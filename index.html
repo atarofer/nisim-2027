@@ -647,6 +647,18 @@ footer .gold-name{font-size:1.25em}
 .maya::after{content:"";position:absolute;left:0;right:0;top:-140px;height:280px;z-index:3;pointer-events:none;
   background:linear-gradient(#26304a00 0%,#26304a 50%,#26304a00 100%)}
 @media (max-width:899px){.maya::after{top:-90px;height:180px}}
+/* v41 (Maya 26.12 21:00): price note in parentheses, handwritten gold with shimmer */
+.price .note,.offer .note{font-family:"Gveret Levin",var(--serif)!important;font-weight:400!important;letter-spacing:-.01em;
+  background:linear-gradient(100deg,#9a6b1f 0%,#e9c77a 22%,#fff4cf 38%,#d9a94b 55%,#a87522 72%,#f3d48a 88%,#9a6b1f 100%);background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+  filter:drop-shadow(0 1px 0 #4a300c88) drop-shadow(0 0 7px #f6dc9a66);animation:goldshine 5s linear infinite}
+.price .note{font-size:1.25em!important;display:inline-block;padding:0 .1em}
+.offer .note{font-size:clamp(28px,2.7vw,34px)!important;display:inline-block}
+@keyframes goldshine{0%{background-position:0% 50%}100%{background-position:220% 50%}}
+.price .note{background-image:linear-gradient(100deg,#e2b85c 0%,#ffe7a8 25%,#fffaf0 40%,#f2cd78 58%,#d9a540 75%,#ffe09a 90%,#e2b85c 100%)!important;
+  filter:drop-shadow(0 1px 1px #1a203a) drop-shadow(0 0 4px #1a203acc) drop-shadow(0 0 10px #f6dc9a55)!important}
+.price .note{background:none!important;-webkit-text-fill-color:#ffd77a!important;color:#ffd77a!important;animation:none!important;filter:none!important;
+  text-shadow:0 1px 0 #6b4a12,0 0 2px #1a203a,0 2px 6px #1a203ad9,0 0 14px #f6dc9a88!important}
 </style>
 </head>
 <body>
@@ -663,7 +675,7 @@ footer .gold-name{font-size:1.25em}
     <p class="when"><span>יום רביעי, 30.12</span> <span class="sep" aria-hidden="true">|</span> <span>20:30</span> <small>(שעון ישראל)</small></p>
     <p class="recq"><span class="q">רגע, אבל אם לא תוכלי להיות?</span><span class="a">את מקבלת הקלטה! כן כן!</span></p>
     <a class="cta dark" href="https://thegoodwitchclub.com/join/nisim-2027">אני רוצה להיות שם <img class="tgw" src="assets/tgw-logo-gold.png" width="440" height="440" alt="" aria-hidden="true"> <i aria-hidden="true">←</i></a>
-    <p class="price">השתתפות בלייב: <b>122 ש״ח בלבד</b> <span class="note">מחיר מיוחד, חד פעמי</span><span class="incl-h">כולל הקלטה של הלייב</span></p>
+    <p class="price">השתתפות בלייב: <b>122 ש״ח בלבד</b> <span class="note">(מחיר מיוחד וחד פעמי)</span><span class="incl-h">כולל הקלטה של הלייב</span></p>
   </div>
   <div class="stage">
     <div class="film">
@@ -731,7 +743,7 @@ footer .gold-name{font-size:1.25em}
     </div>
     <p class="fine">צילומי מסך אמיתיים מאינסטגרם. שמות ותמונות פרופיל טושטשו</p>
     <div class="cta-row"><a class="cta" href="https://thegoodwitchclub.com/join/nisim-2027">גם אני רוצה נס ב-2027 <img class="tgw" src="assets/tgw-logo-gold.png" width="440" height="440" alt="" aria-hidden="true"> <i aria-hidden="true">←</i></a>
-      <p class="price">השתתפות בלייב: <b>122 ש״ח בלבד</b> <span class="note">מחיר מיוחד, חד פעמי</span></p></div>
+      <p class="price">השתתפות בלייב: <b>122 ש״ח בלבד</b> <span class="note">(מחיר מיוחד וחד פעמי)</span></p></div>
   </section>
 </div>
 
@@ -775,7 +787,7 @@ footer .gold-name{font-size:1.25em}
     <p class="name">מאסטרקלאס 2027 | אתגר הניסים</p>
     <p>לייב, יום רביעי 30.12 בשעה 20:30 (שעון ישראל)</p>
     <p class="sum">122 ש״ח בלבד</p>
-    <p class="note">מחיר מיוחד, חד פעמי</p>
+    <p class="note">(מחיר מיוחד וחד פעמי)</p>
     <p class="incl">כולל הקלטה של הלייב</p>
     <a class="cta" href="https://thegoodwitchclub.com/join/nisim-2027">אני בפנים <img class="tgw" src="assets/tgw-logo-gold.png" width="440" height="440" alt="" aria-hidden="true"> <i aria-hidden="true">←</i></a>
     <p class="safe">התשלום מאובטח דרך PayMe</p>
