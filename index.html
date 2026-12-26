@@ -629,6 +629,10 @@ footer .gold-name{font-size:1.25em}
 @keyframes storysea{0%{background-position:44% 26%}50%{background-position:50% 34%}100%{background-position:56% 28%}}
 @keyframes storysea2{0%{background-position:58% 55%}100%{background-position:42% 63%}}
 @media (prefers-reduced-motion:reduce){.story::before,.story::after{animation:none}}
+/* v38 (Maya 26.12 20:45): story heading higher, balanced spacing; gold "messages" line */
+.story{padding-top:clamp(36px,6vw,110px);padding-bottom:clamp(64px,7vw,110px);gap:clamp(14px,2vw,24px)}
+.invite{padding-bottom:clamp(8px,2vw,30px)}
+.story .gold-he.msgs{display:inline-block;font-family:var(--serif);font-size:clamp(25px,2.4vw,36px);font-weight:500;line-height:1.25;padding-bottom:.08em}
 </style>
 </head>
 <body>
@@ -687,7 +691,7 @@ footer .gold-name{font-size:1.25em}
   <section class="story">
     <h2 class="rise" data-words>איך הכול התחיל: תרגיל הנס</h2>
     <div class="body rise">
-      <p>הנה רק חלק מההודעות שלכן</p>
+      <p><span class="gold-he msgs">הנה רק חלק מההודעות שלכן</span></p>
     </div>
   </section>
 
