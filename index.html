@@ -244,7 +244,7 @@ a,button{color:inherit;font:inherit}
 @media (max-width:899px){.cta-row .cta{width:100%}}
 
 /* ---------- maya ---------- */
-.maya{position:relative;background:#eae9e6;display:grid;overflow:hidden}
+.maya{position:relative;background:#eae9e6;display:grid;overflow:visible}
 .maya picture{display:block}
 .maya img{width:100%;height:100%;object-fit:cover}
 .maya .who{padding:10px var(--pad) 84px;position:relative}
@@ -636,6 +636,17 @@ footer .gold-name{font-size:1.25em}
 /* v39 (Maya 26.12 20:45): "השנה כבר הראתה..." bolder and readable over the moving sea */
 .invite .body{font-weight:600;font-size:clamp(22px,1.9vw,28px);line-height:1.5;color:#fff;
   text-shadow:0 1px 2px #1a203ae6,0 2px 10px #1a203acc,0 0 26px #1a203a99}
+/* v40 (Maya 26.12 20:50): bio photo melts out of the dark-blue section above (no hard cut) */
+.maya picture{position:relative}
+.maya picture::after{content:"";position:absolute;inset:0 0 auto;height:30%;z-index:1;pointer-events:none;
+  background:linear-gradient(#26304a 0%,#26304ae0 18%,#26304a8c 42%,#26304a33 70%,#26304a00 100%)}
+@media (max-width:899px){.maya picture{aspect-ratio:2/3}.maya img{object-position:50% 0}.maya picture::after{height:22%}}
+@media (min-width:900px){.maya::before{content:"";position:absolute;inset:0 0 auto;height:300px;z-index:2;pointer-events:none;background:linear-gradient(#26304a 0%,#26304ad9 20%,#26304a80 45%,#26304a2e 72%,#26304a00 100%)}}
+/* v40b: soft bridge straddling the seam so no line shows */
+.maya .who{overflow:hidden}
+.maya::after{content:"";position:absolute;left:0;right:0;top:-140px;height:280px;z-index:3;pointer-events:none;
+  background:linear-gradient(#26304a00 0%,#26304a 50%,#26304a00 100%)}
+@media (max-width:899px){.maya::after{top:-90px;height:180px}}
 </style>
 </head>
 <body>
