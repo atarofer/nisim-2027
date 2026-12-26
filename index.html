@@ -681,7 +681,7 @@ footer .gold-name{font-size:1.25em}
   </div>
   <div class="stage">
     <div class="film">
-      <video id="film" muted loop playsinline preload="metadata" poster="assets/opening-poster.webp" aria-label="מאיה מסבירה את תרגיל הנס">
+      <video id="film" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="assets/opening-poster.webp" aria-label="מאיה מסבירה את תרגיל הנס">
         <source media="(min-width:721px)" src="assets/opening-1080-hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L123.B0"'>
         <source src="assets/opening-720.mp4" type="video/mp4" media="(max-width:720px)">
         <source src="assets/opening-1080.mp4" type="video/mp4">
@@ -848,7 +848,12 @@ footer .gold-name{font-size:1.25em}
 
   /* autoplay with sound (Maya 25.12): try at once; if the browser blocks sound, start with sound on the first touch/click/key anywhere */
   const withSound = () => { watching = true; hero.classList.add('watching'); v.loop = false; v.muted = false; v.volume = 1; v.currentTime = 0; label(); return v.play(); };
-  if (!thrifty) {
+  /* in-app browsers (Instagram/Facebook/TikTok, Ofer 26.12): never try sound on load and never hijack the first touch;
+     the film starts at once, silent and inline; sound/large only via the film or the speaker button */
+  const inApp = /Instagram|FBAN|FBAV|FB_IAB|Line\/|musical_ly|TikTok|BytedanceWebview/i.test(navigator.userAgent);
+  v.muted = true; v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
+  if (inApp) { const kick = () => { if (!watching) quiet(); }; kick(); v.addEventListener('loadeddata', kick, {once: true}); document.addEventListener('visibilitychange', kick); }
+  else if (!thrifty) {
     withSound().catch(() => {
       leave();
       const evs = ['pointerup', 'touchend', 'click', 'keydown'];
