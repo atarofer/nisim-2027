@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>למה ניסים כן יכולים לקרות לך? | לייב ניסים לקראת 2027 עם המכשפה הטובה</title>
+<meta name="description" content="לייב בלתי נשכח עם מאיה שמחי-עטר לקראת 2027. רביעי 30.12, 20:30 שעון ישראל.">
+<meta property="og:title" content="למה ניסים כן יכולים לקרות לך? את קופצת למים ואני איתך">
+<meta property="og:description" content="לייב בלתי נשכח עם מאיה שמחי-עטר לקראת 2027. רביעי 30.12, 20:30 שעון ישראל.">
+<meta property="og:locale" content="he_IL">
+<meta name="theme-color" content="#c9cddb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23edc3b2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/frank.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/opening-poster.webp" as="image">
+<style>
+@font-face{font-family:"Frank Ruhl";src:url(fonts/frank.woff) format("woff");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Gveret Levin";src:url(fonts/gveret-levin.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Playpen Thin";src:url(fonts/playpen-hebrew-100.ttf) format("truetype");font-weight:100;font-display:swap}
+@font-face{font-family:"Bellefair TGW";src:url(fonts/bellefair.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Heebo TGW";src:url(fonts/heebo.woff) format("woff");font-weight:100 900;font-display:swap}
+:root{
+  --ink:#2b2541;--ink-soft:#4b4564;
+  --pearl:#f7f3f5;--rose:#edc3b2;--mist:#aab8cc;--lilac:#d9cbe6;
+  --deep:#26304a;--night:#1d1a33;
+  --iris:linear-gradient(100deg,#f8dccf,#f4d5e2 22%,#d8cdec 44%,#bcd5e6 64%,#d3e8e2 80%,#f8dccf);
+  --serif:"Frank Ruhl","David Libre",serif;
+  --sans:"Heebo TGW",Heebo,Arial,sans-serif;
+  --pad:clamp(20px,5.5vw,96px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:var(--ink);font:400 clamp(18px,1.35vw,21px)/1.65 var(--sans);overflow-x:hidden}
+h1,h2,p,ul,blockquote,dl,dd,figure{margin:0;padding:0}
+ul{list-style:none}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1;text-wrap:balance}
+img,video{display:block;max-width:100%}
+a,button{color:inherit;font:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* ---------- call to action ---------- */
+.cta{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  min-height:64px;padding:.7em 1.7em;border-radius:99px;text-decoration:none;font-weight:600;font-size:clamp(20px,1.6vw,24px);line-height:1.2;
+  background:var(--iris);background-size:260% 100%;color:var(--ink);animation:sheen 9s ease-in-out infinite alternate;
+  box-shadow:0 0 0 1px #ffffffb0 inset,0 14px 44px -10px #f0c4b48c;transition:transform .25s,box-shadow .25s}
+.cta i{font-style:normal;transition:transform .25s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #fff inset,0 20px 54px -10px #f0c4b4d0}
+.cta:hover i{transform:translateX(-5px)}
+.cta.dark{color:#fff;background:var(--ink);animation:none;box-shadow:0 16px 40px -14px #2b2541b0}
+.cta.dark::before{content:"";position:absolute;inset:-3px;border-radius:inherit;z-index:-2;background:var(--iris);background-size:260% 100%;animation:sheen 6s ease-in-out infinite alternate}
+.cta.dark::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:var(--ink)}
+@keyframes sheen{to{background-position:100% 0}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;isolation:isolate;min-height:100svh;overflow:hidden;background:#c9cddb}
+.hero-bg,.hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-bg{z-index:-2}
+.moon{display:none;position:absolute;z-index:-2;pointer-events:none;animation:moonfloat 14s ease-in-out infinite alternate}
+@keyframes moonfloat{to{transform:translate3d(0,8px,0) scale(1.03)}}
+@media (min-width:900px){.moon{display:block;width:clamp(170px,17vw,270px);top:2.5%;left:clamp(40%,44vw,48%)}}
+@media (prefers-reduced-motion:reduce){.moon{animation:none}}
+.glints{position:absolute;inset:auto 0 0;width:100%;height:30%;pointer-events:none;z-index:-1}
+/* living sea (Maya 25.12): the photo breathes, light wave lines drift over the water. Transforms only, so it stays cheap on phones */
+.hero-bg img{animation:breathe 22s ease-in-out infinite alternate;transform-origin:50% 80%}
+@keyframes breathe{to{transform:scale(1.045)}}
+.swell{position:absolute;inset:auto 0 0;height:var(--sea,30%);z-index:-1;overflow:hidden;pointer-events:none;perspective:260px;perspective-origin:50% 0;
+  -webkit-mask:linear-gradient(transparent,#000 30%);mask:linear-gradient(transparent,#000 30%)}
+.swell i{position:absolute;left:-60%;width:220%;top:-10%;height:130%;transform-origin:50% 0;transform:rotateX(58deg);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='44'%3E%3Cg fill='none' stroke='%23fff' stroke-linecap='round' stroke-width='1.2' opacity='.8'%3E%3Cpath d='M8 22q13-6 26 0'/%3E%3Cpath d='M118 9q10-5 20 0'/%3E%3Cpath d='M168 34q15-7 30 0'/%3E%3Cpath d='M58 37q8-4 16 0'/%3E%3Cpath d='M206 15q9-4 18 0'/%3E%3C/g%3E%3C/svg%3E") 0 0/240px 44px;
+  opacity:.4;animation:drift 16s linear infinite}
+.swell i+i{background-size:170px 31px;background-position:60px 14px;opacity:.28;animation:drift2 11s linear infinite}
+@keyframes drift{from{transform:rotateX(58deg) translate3d(0,0,0)}to{transform:rotateX(58deg) translate3d(-240px,44px,0)}}
+@keyframes drift2{from{transform:rotateX(58deg) translate3d(-170px,0,0)}to{transform:rotateX(58deg) translate3d(0,31px,0)}}
+.night .swell{--sea:44%}
+.night .swell i{opacity:.22}.night .swell i+i{opacity:.15}
+.shot{list-style:none}
+/* wind (Maya 25.12): words and letters are blown in softly from the right, then a light breeze passes through them every few seconds */
+[data-words] .w,[data-letters] .l{display:inline-block;opacity:0;transform:translate3d(.7em,-.18em,0) rotate(-5deg) skewX(-8deg);filter:blur(7px);
+  transition:opacity 1.3s,transform 1.6s cubic-bezier(.16,.8,.24,1),filter 1.3s;transition-delay:calc(var(--i) * 95ms)}
+[data-letters] .l{transition-delay:calc(var(--i) * 55ms)}
+[data-words].in .w,[data-letters].in .l{opacity:1;transform:none;filter:none}
+.breeze .w,.breeze .l{animation:gust var(--gust,9s) ease-in-out calc(var(--i) * 80ms) infinite}
+.breeze .l{animation-delay:calc(var(--i) * 45ms)}
+.breeze .glow{animation:shimmer 6s ease-in-out infinite,gust var(--gust,9s) ease-in-out calc(var(--i) * 80ms) infinite}
+@keyframes gust{0%,30%,100%{transform:none}9%{transform:translate3d(-.05em,-.09em,0) rotate(-1.4deg) skewX(-3deg)}18%{transform:translate3d(.02em,.03em,0) rotate(.6deg)}}
+.eyebrow{font-family:var(--serif);font-size:clamp(21px,1.9vw,28px);letter-spacing:.02em;color:#6d4354;margin-bottom:.45em;display:flex;align-items:center;gap:.55em}
+.eyebrow::before,.eyebrow::after{content:"";height:1px;width:2.2em;background:linear-gradient(90deg,transparent,#6d435499)}
+.eyebrow::after{background:linear-gradient(270deg,transparent,#6d435499)}
+[data-letters] .l{white-space:pre}
+.eyebrow{color:#55304a;font-weight:500}
+.hero .eyebrow{width:fit-content;padding:.22em .95em .28em;border-radius:99px;background:#f7f3f5e0;box-shadow:0 6px 24px -10px #2b254166;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);font-size:clamp(22px,2vw,28px)}
+.hero .eyebrow::before,.hero .eyebrow::after{display:none}
+.price{margin-top:12px;font-size:17px;line-height:1.4;font-weight:500}
+.price b{font-weight:700;font-size:1.15em}
+.voices .price{color:#f3e9ef}
+.offer{margin-top:clamp(40px,5vw,64px);width:min(100%,520px);padding:30px clamp(22px,3vw,40px) 28px;border-radius:30px;background:#ffffff14;box-shadow:0 0 0 1px #ffffff40 inset,0 30px 80px -40px #000;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);position:relative;z-index:1;display:grid;gap:6px}
+.offer .name{font-family:var(--serif);font-size:clamp(25px,2.4vw,34px);line-height:1.2}
+.offer .sum{font-size:clamp(46px,5vw,66px);font-family:var(--serif);line-height:1.1;margin:8px 0 16px;color:#f6d5c8}
+.offer .cta{width:100%}
+/* gold club symbol (existing TGW ring cut-out, recoloured gold only, shape unchanged) */
+.brandmark{display:flex;align-items:center;gap:.45em;width:fit-content;margin-bottom:.5em;font-size:clamp(26px,2.5vw,38px);line-height:1}
+.brandmark .tgw{width:1.75em;filter:drop-shadow(0 0 8px #f3d79a80) drop-shadow(0 1px 1px #5a3c1455)}
+.gold-name{font-family:"Bellefair TGW","Cormorant Garamond",serif;letter-spacing:.06em;white-space:nowrap;padding:.08em 0;
+  background:linear-gradient(105deg,#8a6420 0%,#c99a3e 18%,#f2d58a 32%,#fff7dc 40%,#e8c06a 48%,#b07f2c 62%,#e9c977 78%,#8a6420 100%) 0 0/250% 100%;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#c99a3e;
+  filter:drop-shadow(0 1px 0 #6b4a1a40) drop-shadow(0 0 10px #f6dc9a70);animation:goldshine 5s ease-in-out infinite,goldin 1.6s ease-out both}
+@keyframes goldshine{0%{background-position:100% 0}55%,100%{background-position:0 0}}
+@keyframes goldin{from{opacity:0;letter-spacing:.3em}to{opacity:1;letter-spacing:.06em}}
+.hero h1 .sig{font-family:"Gveret Levin",var(--serif);font-weight:400;color:#7c4660;letter-spacing:0;line-height:1.1;margin:.12em 0 .18em;
+  font-size:clamp(36px,10vw,56px);transform:rotate(-2.5deg);transform-origin:100% 50%;text-shadow:0 1px 14px #fff8}
+@media (min-width:900px){.hero h1 .sig{font-size:clamp(40px,min(4vw,7.4svh),70px)}}
+.sig .heart{display:inline-block;width:.42em;height:.42em;margin-inline-start:.22em;vertical-align:.12em;fill:#c4566f;filter:drop-shadow(0 0 4px #f3b7c480)}
+.tgw{display:block;flex:none;height:auto;filter:drop-shadow(0 1px 1.5px #5a3c1466)}
+.hero .eyebrow .tgw{width:1.9em;margin-inline-start:-.35em}
+.cta .tgw{width:1.75em;filter:drop-shadow(0 0 6px #f3d79a55)}
+.offer .offer-seal{width:clamp(78px,8vw,104px);justify-self:center;margin:-4px 0 8px;filter:drop-shadow(0 0 14px #f0cf8a55)}
+.price .note{font-weight:400;white-space:nowrap}
+.offer .note{font-size:clamp(17px,1.5vw,20px);color:#e9e2ef;margin:-10px 0 14px}
+.offer .safe{margin-top:10px;font-size:15px;color:#d9d3e2}
+.glow{font-style:normal;background:linear-gradient(100deg,currentColor 30%,#f3c9b8 45%,#fff6ee 50%,#c9b8ec 55%,currentColor 70%) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 6s ease-in-out infinite}
+.hero .glow{background-image:linear-gradient(100deg,#7c4660 20%,#b8657f 42%,#d98f7a 50%,#9a7fd0 58%,#4c4f86 80%)}
+@keyframes shimmer{0%,35%{background-position:100% 0}75%,100%{background-position:0 0}}
+.hero h1>span,.hero .jump>span{display:block}
+.hero .ask{font-weight:400}
+.hero .jump{font-weight:500;letter-spacing:-.02em}
+.hero .jump .w{background:linear-gradient(100deg,#2b2541 8%,#7c4660 42%,#4c4f86 72%,#2f5872) 0 0/240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero .jump>span+span .w{background-position:100% 0}
+.when{font-weight:600}
+.film video{width:100%;height:100%;object-fit:cover;background:transparent}
+.bar{display:flex;align-items:center;gap:12px;direction:rtl;color:#fff}
+.bar button{appearance:none;border:0;cursor:pointer;min-height:48px;border-radius:99px;font-weight:600;font-size:17px;line-height:1}
+.bar .go{display:flex;align-items:center;gap:10px;padding:0 20px;background:#fff;color:var(--ink);box-shadow:0 6px 24px #0003}
+.bar svg{width:18px;height:18px;fill:currentColor;flex:none}
+.bar .seek,.bar .time,.bar .mute,.bar .i-pause{display:none}
+.bar .mute{width:48px;padding:0;place-items:center;background:#0006;color:#fff}
+.bar .time{font-size:15px;font-variant-numeric:tabular-nums;text-shadow:0 1px 6px #000}
+.bar input{flex:1;min-width:0;height:44px;direction:ltr;accent-color:var(--rose);cursor:pointer}
+.watching .bar .seek{display:flex;flex:1;min-width:0}
+.watching .bar .time{display:block}
+.watching .bar .mute{display:grid}
+.watching .bar .go{width:48px;padding:0;justify-content:center;flex:none}
+.watching .bar .go b{display:none}
+.watching:not(.paused) .bar .i-pause{display:block}
+.watching:not(.paused) .bar .i-play{display:none}
+.bar b{font-weight:600}
+/* "לחצי לשמוע" (Maya 25.12): speaker + soft pulse while the film plays silently */
+.bar .i-snd{display:none}
+.hero:not(.watching) .bar .i-snd{display:block;width:21px;height:21px}
+.hero:not(.watching) .bar .i-play{display:none}
+.hero:not(.watching) .bar .go{font-size:18px;padding:0 22px;animation:listen 2.4s ease-in-out infinite}
+@keyframes listen{0%,100%{box-shadow:0 6px 24px #0003,0 0 0 0 #ffffffb0}50%{box-shadow:0 6px 24px #0003,0 0 0 11px #ffffff00}}
+.hero:not(.watching) .film{cursor:pointer}
+
+@media (max-width:899px){
+  .hero{display:flex;flex-direction:column;justify-content:flex-end;min-height:calc(100svh + 80px)}
+  .film{position:absolute;inset-inline:0;top:min(0px,calc((100svh - 780px)*.35));aspect-ratio:9/16;z-index:-1;
+    -webkit-mask:linear-gradient(#000 60%,transparent 86%);mask:linear-gradient(#000 60%,transparent 86%)}
+  .bar{position:absolute;top:max(12px,env(safe-area-inset-top));inset-inline:14px;z-index:3}
+  .copy{padding:0 var(--pad) calc(80px + max(26px,env(safe-area-inset-bottom)));position:relative;z-index:1}
+  .copy::before{content:"";position:absolute;inset:-70px 0 60px;z-index:-1;background:linear-gradient(transparent,#e5dfe8d9 90px,#e6dfe6c8 74%,transparent)}
+  .hero .ask{font-size:clamp(30px,9.2vw,60px);line-height:1.02}
+  .hero .jump{font-size:clamp(50px,15.4vw,104px);line-height:.98;padding-bottom:.06em}
+  .lead{font-size:19px;line-height:1.4;margin-top:4px}
+  .when{font-size:18px;margin-bottom:16px}
+  .hero .cta{width:100%}
+  .glints{height:22%}
+  .hero.watching{justify-content:flex-start;padding-top:calc(177.8vw + 18px)}
+  .watching .film{top:0;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
+  .watching .copy::before{display:none}
+}
+@media (min-width:600px) and (max-width:899px){.hero:not(.watching) .film{top:-15vw}}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(32px,5vw,96px);padding:24px var(--pad) 104px;min-height:max(calc(100svh + 80px),720px)}
+  /* Maya 25.12: no frame, the film melts into the sky and sea */
+  .film{position:relative;height:min(86svh,860px);min-height:580px;aspect-ratio:9/16;margin-inline-end:clamp(0px,4vw,80px);
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+  .film video{-webkit-mask-image:radial-gradient(ellipse 74% 70% at 50% 50%,#000 86%,transparent 100%);mask-image:radial-gradient(ellipse 74% 70% at 50% 50%,#000 86%,transparent 100%)}
+  .watching .film{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  .watching .film video{-webkit-mask-image:linear-gradient(transparent,#000 7%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 7%,#000 86%,transparent)}
+  .stage{position:relative}
+  .bar{position:absolute;bottom:22px;inset-inline-start:24px;inset-inline-end:calc(24px + clamp(0px,4vw,80px));z-index:3;justify-content:center}
+  .hero .ask{font-size:clamp(40px,min(4.6vw,8.6svh),88px);line-height:1.04}
+  .hero .jump{font-size:clamp(60px,min(7.4vw,13.6svh),136px);line-height:.98;margin-top:.1em;padding-bottom:.08em}
+  .lead{font-size:clamp(21px,1.75vw,27px);margin-top:.4em;line-height:1.45}
+  .when{font-size:clamp(19px,1.5vw,23px);margin-bottom:1.5em}
+}
+
+/* ---------- under water ---------- */
+.water{position:relative;isolation:isolate;z-index:1;margin-top:-80px;color:#fff;background:linear-gradient(#7f93b000,#7f93b0 80px,#4b5d7f 26%,#33415f 52%,#26304a)}
+.water-bg{position:absolute;inset:0 0 auto;height:min(150vw,1750px);z-index:-1;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 100px 55%,transparent);mask:linear-gradient(transparent,#000 100px 55%,transparent)}
+.water-bg img{width:100%;height:100%;object-fit:cover;animation:caustic 18s ease-in-out infinite alternate}
+@keyframes caustic{to{transform:scale(1.07) translate3d(-1.5%,1%,0)}}
+.water-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#33415f8f 34%,#33415f5c)}
+@media (max-width:899px){.water-bg{height:1150px}}
+.invite{padding:clamp(150px,22vw,330px) var(--pad) 0;display:grid;gap:clamp(44px,6vw,96px)}
+.invite h2{font-size:clamp(46px,7.6vw,122px);max-width:9.5em;text-shadow:0 2px 40px #26304a80}
+.invite .body{max-width:31em;font-size:clamp(20px,1.7vw,25px);display:grid;gap:1em}
+.leap{font-family:var(--serif);font-size:clamp(31px,3.3vw,56px);line-height:1.18;font-weight:300}
+@media (min-width:900px){
+  .invite{grid-template-columns:repeat(12,1fr);column-gap:24px}
+  .invite h2{grid-column:1/-1}
+  .invite .body{grid-column:1/7}
+  .leap{grid-column:7/-1;align-self:end}
+}
+.story{padding:clamp(100px,13vw,200px) var(--pad) clamp(70px,8vw,120px);display:grid;gap:28px}
+.story h2{font-size:clamp(38px,5vw,76px)}
+.story .body{font-size:clamp(20px,1.7vw,25px);max-width:29em;display:grid;gap:1em}
+@media (min-width:900px){.story{grid-template-columns:repeat(12,1fr);column-gap:24px}.story h2{grid-column:1/7}.story .body{grid-column:7/-1}}
+
+.ticker{overflow:hidden;border-block:1px solid #ffffff2e;padding:16px 0;font-family:var(--serif);font-size:clamp(22px,2.2vw,32px);direction:ltr;white-space:nowrap}
+.ticker div{display:inline-flex;animation:run 38s linear infinite}
+.ticker p{display:inline-flex;flex:none}
+.ticker span{direction:rtl;padding:0 1.1em;position:relative}
+.ticker span::after{content:"";position:absolute;right:-5px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#f0cfc3 50%,#aab8cc)}
+.ticker:hover div{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-25%)}}
+
+.voices{padding:clamp(70px,8vw,130px) 0 clamp(90px,10vw,150px)}
+.voices header{padding:0 var(--pad);display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.voices h2{font-size:clamp(50px,7.6vw,120px)}
+.hold{min-height:48px;padding:0 20px;border-radius:99px;border:1px solid #ffffff80;background:#ffffff14;color:#fff;cursor:pointer;font-size:17px;transition:background .2s}
+.hold:hover{background:#ffffff38}
+.hold .hold-off,.hold[aria-pressed=true] .hold-on{display:none}
+.hold[aria-pressed=true] .hold-off{display:inline}
+/* proof: real screenshots rising like bubbles from the deep (Maya 25.12) */
+.river{position:relative;margin-top:clamp(28px,3.4vw,48px);padding:0 var(--pad)}
+.shots{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));align-items:start}
+.shot img{width:100%;height:auto;border-radius:22px;background:#fff;box-shadow:0 0 0 1px #ffffffd0,0 22px 50px -18px #0c1430b3,0 0 46px -10px #f4d5e26b}
+.flow .shots{display:none}
+.lanes{display:flex;gap:clamp(16px,2vw,28px);height:min(82svh,860px);overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 14% 86%,transparent);mask:linear-gradient(transparent,#000 14% 86%,transparent)}
+.lane{flex:1;min-width:0}
+.lane .track{display:grid;gap:22px;padding-bottom:22px;animation:upward var(--dur,90s) linear infinite;will-change:transform}
+.lane:nth-child(2) .track{animation-delay:calc(var(--dur,90s) * -.37)}
+.lane:nth-child(3) .track{animation-delay:calc(var(--dur,90s) * -.71)}
+.lane .shot{animation:bob 7s ease-in-out infinite alternate}
+.lane .shot:nth-child(2n){animation-duration:9s;animation-delay:-3s}
+.lane .shot:nth-child(3n){animation-duration:8s;animation-delay:-5s}
+.lanes:hover .track,.lanes:hover .shot,.lanes.held .track,.lanes.held .shot{animation-play-state:paused}
+@keyframes upward{to{transform:translateY(-50%)}}
+@keyframes bob{from{transform:translateX(-5px) rotate(-.9deg)}to{transform:translateX(5px) rotate(.9deg)}}
+.fine{padding:22px var(--pad) 0;font-size:16px;color:#dfe5ee}
+.voices .cta-row{padding:clamp(40px,5vw,70px) var(--pad) 0}
+@media (max-width:899px){.cta-row .cta{width:100%}}
+
+/* ---------- maya ---------- */
+.maya{position:relative;background:#eae9e6;display:grid;overflow:hidden}
+.maya picture{display:block}
+.maya img{width:100%;height:100%;object-fit:cover}
+.maya .who{padding:10px var(--pad) 84px;position:relative}
+.maya h2{font-size:clamp(50px,7vw,112px)}
+.maya .role{font-family:var(--serif);font-size:clamp(25px,2.5vw,38px);margin-top:.35em;color:#6d4354}
+.maya .bio{margin-top:1.2em;max-width:25em;font-size:clamp(20px,1.7vw,25px)}
+@media (max-width:899px){.maya picture{aspect-ratio:4/5;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}.maya img{object-position:50% 78%}}
+@media (min-width:900px){.maya{grid-template-columns:1fr 1fr;min-height:min(100svh,980px)}.maya .who{align-self:center;padding-block:100px;order:-1}.maya picture{height:100%;min-height:0;position:relative}.maya img{position:absolute;inset:0;object-position:50% 72%;-webkit-mask:linear-gradient(90deg,#000 76%,transparent);mask:linear-gradient(90deg,#000 76%,transparent)}}
+
+/* ---------- night ---------- */
+.night{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:var(--night);text-align:center;min-height:max(100svh,900px);display:flex;flex-direction:column;align-items:center;padding:clamp(300px,44svh,440px) var(--pad) 56px}
+.night .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(#1d1a3300 20%,#1d1a339e 44%,#1d1a3385 70%,#1d1a33c2)}
+.night .hero-bg img{object-position:50% 0}
+@media (min-width:900px){.night{padding-top:max(510px,36vw)}}
+.night .glints{height:44%}
+.facts{display:grid;gap:4px;font-size:clamp(20px,1.7vw,25px)}
+.facts .date{font-family:var(--serif);font-size:clamp(40px,5vw,72px);line-height:1.1}
+.facts .rec{margin-top:10px;font-size:.88em;color:#e9e2ee}
+.count{min-height:1.65em;color:#f6d5c8;font-weight:600;font-variant-numeric:tabular-nums}
+.close{margin-top:clamp(56px,7vw,90px);font-size:clamp(21px,1.9vw,28px)}
+.plunge{position:relative;margin:.08em 0 .8em;font-size:clamp(72px,14.5vw,230px);font-weight:400;letter-spacing:-.02em}
+.plunge span{display:block}
+.plunge .mirror{position:absolute;inset:auto 0 auto;top:.64em;transform:scaleY(-.7);transform-origin:50% 50%;opacity:.5;filter:url(#ripple);-webkit-mask:linear-gradient(transparent 12%,#000 85%);mask:linear-gradient(transparent 12%,#000 85%);pointer-events:none;animation:sway 5s ease-in-out infinite alternate}
+@keyframes sway{from{transform:scaleY(-.68) skewX(-1.2deg)}to{transform:scaleY(-.74) skewX(1.2deg)}}
+.night .cta{position:relative;z-index:1}
+.seal{margin-top:44px;font-family:var(--serif);font-size:clamp(22px,2vw,30px)}
+footer{margin-top:auto;padding-top:56px;font-size:16px;color:#d9d3e2}
+
+.toast{position:fixed;inset-inline:16px;bottom:20px;z-index:9;margin:auto;width:fit-content;max-width:calc(100% - 32px);padding:14px 22px;border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 12px 40px #0005;font-size:17px;line-height:1.4;opacity:0;visibility:hidden;transform:translateY(12px);transition:.25s}
+.toast.on{opacity:1;visibility:visible;transform:none}
+
+.js .rise{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rise{opacity:1;transform:none}
+  [data-words] .w,[data-letters] .l{opacity:1;transform:none;filter:none}
+  .glints,.swell{display:none}
+  .ticker{white-space:normal}.ticker div{display:block}.ticker p{flex-wrap:wrap;justify-content:center}.ticker p+p{display:none}
+}
+
+/* ===== v5 (Maya 25.12 voice notes) ===== */
+/* hero: everything centred, question bigger than the "jump" lines, small white signature under "ואני איתך" */
+.hero .copy{text-align:center}
+.hero .brandmark{margin-inline:auto}
+.hero h1 .sig{display:block;font-size:clamp(23px,6vw,30px);color:#fff;transform:rotate(-2deg);transform-origin:50% 50%;margin:.35em 0 .1em;
+  text-shadow:0 1px 2px #2b254199,0 2px 14px #2b2541a6}
+.hero h1 .sig .heart{fill:#fff;filter:drop-shadow(0 1px 2px #2b254199)}
+.hero .when{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:.45em;width:fit-content;max-width:100%;margin-inline:auto;
+  padding:.28em 1em .34em;border-radius:22px;background:#2b2541b8;color:#fff;font-weight:600;letter-spacing:.01em;
+  box-shadow:0 10px 30px -12px #2b2541aa;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.hero .when small{font-size:.62em;font-weight:500;opacity:.92}
+.hero .when .sep{opacity:.55;font-weight:400}
+@media (max-width:899px){
+  .hero .ask{font-size:clamp(38px,11vw,64px);line-height:1.04}
+  .hero .jump{font-size:clamp(30px,8.6vw,54px);line-height:1.02;margin-top:.12em}
+  .hero .when{font-size:clamp(23px,6.4vw,32px);margin-bottom:16px;row-gap:0;padding-inline:.8em}
+  .hero .when small{flex-basis:100%;font-size:.6em}
+}
+@media (min-width:900px){
+  .hero h1 .sig{font-size:clamp(26px,min(2.2vw,4.2svh),36px)}
+  .hero .ask{font-size:clamp(50px,min(5.5vw,10.2svh),104px);line-height:1.04}
+  .hero .jump{font-size:clamp(40px,min(4.3vw,8svh),82px);margin-top:.14em}
+  .hero .when{font-size:clamp(28px,min(2.5vw,4.6svh),40px);margin-bottom:1.1em}
+  /* moon in the middle, in the open sky between the film and the words (not behind the film) */
+  .hero .moon{width:clamp(130px,12vw,200px);top:3%;left:var(--moon-x,50%);transform:translateX(-50%);animation:none}
+  .hero .moon{animation:moonfloat-c 14s ease-in-out infinite alternate}
+  @keyframes moonfloat-c{from{transform:translateX(-50%)}to{transform:translate3d(-50%,8px,0) scale(1.03)}}
+}
+/* film edges: soft on all four sides now that the moon no longer hides the top edge */
+@media (min-width:900px){
+  .hero:not(.watching) .film{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 10%,#000 86%,transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 10%,#000 86%,transparent);
+    -webkit-mask-composite:source-in;mask-composite:intersect}
+}
+/* invite: gold, centred, one column (no side-by-side boxes) */
+.invite{text-align:center;justify-items:center;gap:clamp(26px,3.4vw,48px)}
+.invite h2.gold-h{max-width:13em;font-size:clamp(42px,6.4vw,104px);line-height:1.08;text-shadow:none;font-weight:600;filter:drop-shadow(0 1px 1px #1a203acc) drop-shadow(0 3px 16px #1a203ab3)}
+.invite h2.gold-h .w{background:linear-gradient(105deg,#b8862e 0%,#e2b456 22%,#f8de98 40%,#fff3cf 47%,#efc76c 56%,#c99436 74%,#f2d27c 100%) 0 0/220% 100%;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#e8c06a;padding-bottom:.06em}
+.invite .year-line{font-family:var(--serif);font-size:clamp(36px,5vw,80px);line-height:1.12;color:#fff;text-shadow:0 2px 30px #26304a99}
+.invite .body,.invite .leap{max-width:32em}
+@media (min-width:900px){
+  .invite{grid-template-columns:1fr}
+  .invite h2,.invite .body,.invite .leap{grid-column:1/-1}
+  .leap{align-self:auto}
+}
+/* about Maya: longer bio */
+.maya .bio{display:grid;gap:.85em;max-width:30em}
+/* night: the moon stays still and sits higher, clear of the date */
+.night .hero-bg{inset:auto 0 0;top:-13%;height:113%}
+.night .hero-bg img{animation:none}
+/* closing headline (longer line): words never split, two lines on phones */
+.lw,.plunge .lw{display:inline-block;white-space:nowrap}
+.plunge{font-size:clamp(50px,7.4vw,124px);line-height:1.05;max-width:100%;white-space:nowrap}
+@media (max-width:899px){.plunge{white-space:normal}}
+@media (max-width:640px){.plunge{font-size:clamp(46px,13.6vw,72px)}.plunge .mirror{display:none}}
+
+/* ===== v6 (Maya 25.12 long voice note) ===== */
+/* 1. every purple/lilac highlight -> bright gold, same metal as "The Good Witch" */
+.gold-he,.hero .glow,.hero .jump .w,.voices .glow,.hero .when span:not(.sep){
+  background:linear-gradient(105deg,#9a6d22 0%,#c99a3e 18%,#f2d58a 34%,#fff4d2 42%,#e8c06a 50%,#b07f2c 64%,#e9c977 80%,#9a6d22 100%) 0 0/250% 100%;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#d9ad55;
+  animation:goldshine 5s ease-in-out infinite}
+.hero .jump>span+span .w{background-position:0 0}
+/* gold on the pale hero sky needs a dark edge to stay readable */
+.hero .glow,.hero .jump{filter:drop-shadow(0 1px 0 #3a2a10a6) drop-shadow(0 0 10px #2b254133)}
+.voices .glow,.gold-he{filter:drop-shadow(0 1px 1px #1a203acc) drop-shadow(0 0 14px #f6dc9a40)}
+.breeze .glow{animation:goldshine 5s ease-in-out infinite,gust var(--gust,9s) ease-in-out calc(var(--i) * 80ms) infinite}
+/* date line: gold on a deep night pill (was white on purple) */
+.hero .when{background:#141a2ee6;box-shadow:0 10px 30px -12px #141a2ecc,0 0 0 1px #e8c06a59 inset}
+.hero .when small{-webkit-text-fill-color:#f3e6c4;color:#f3e6c4;background:none}
+.hero .when .sep{color:#e8c06a}
+/* 2 + 5. sign-up buttons bigger */
+.hero .cta,.cta-row .cta{font-size:clamp(23px,6vw,30px);min-height:80px;padding:.75em 1.1em;gap:.45em;font-weight:700;white-space:nowrap}
+.hero .cta .tgw,.cta-row .cta .tgw{width:1.9em}
+/* 3. price: white, a little bigger, the one-time note bigger too */
+.price{color:#fff;font-size:clamp(20px,5.4vw,23px);font-weight:600;text-shadow:0 1px 2px #1d1a33cc,0 2px 14px #1d1a33a6}
+.price b{font-size:1.18em}
+.price .note{font-size:1em;font-weight:500}
+.voices .price{color:#fff}
+.offer .sum{color:#fff}
+.offer .note{font-size:clamp(20px,1.9vw,24px);color:#fff}
+@media (min-width:900px){.price{font-size:clamp(21px,1.6vw,25px)}.hero .cta,.cta-row .cta{font-size:clamp(26px,2vw,32px)}}
+/* 6. "The Good Witch" under Maya's name */
+.maya .role{font-size:clamp(30px,3vw,46px);margin-top:.3em}
+.maya .role .gold-name{filter:drop-shadow(0 1px 0 #5a3c1466) drop-shadow(0 0 8px #f6dc9a55)}
+/* 10. recording: bold and prominent */
+.facts .rec{margin-top:16px;font-size:1.15em;color:#fff}
+.facts .rec strong{display:inline-block;padding:.25em 1em;border-radius:99px;font-weight:700;background:#ffffff1f;box-shadow:0 0 0 1px #e8c06a99 inset}
+.offer .incl{font-size:clamp(19px,1.7vw,22px);font-weight:700;color:#fff;margin:-4px 0 16px}
+/* 9. "2027 מתחילה בבקשה אחת" bigger, gold */
+.gold-he.big{display:inline-block;font-family:var(--serif);font-size:clamp(34px,4vw,58px);line-height:1.2;padding-bottom:.1em}
+/* 4. story is now heading + one line: stack them, centred like the invite above */
+.story{text-align:center;justify-items:center;gap:18px}
+@media (min-width:900px){.story h2,.story .body{grid-column:1/-1}}
+/* 12. footer brand in gold */
+footer .gold-name{font-size:1.25em}
+/* v7: space sig/lead, recording-included callout */
+.hero h1 .sig{margin-bottom:.55em}
+.hero .lead{margin-top:1.6em;padding-top:.9em}
+.hero .recq{display:flex;flex-direction:column;align-items:center;gap:.15em;margin:-.2em auto 1.1em;line-height:1.2;text-align:center}
+.hero .recq .q{font-weight:800;color:#2b2541;font-size:clamp(21px,6.1vw,34px);white-space:nowrap;text-shadow:0 0 12px #fff9,0 0 2px #fff}
+.hero .recq .a{font-family:var(--serif);font-weight:700;font-size:clamp(27px,7.6vw,38px);background:linear-gradient(180deg,#fff3c8,#e8c06a 55%,#c9962f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#e8c06a;filter:drop-shadow(0 2px 6px #141a2e)}
+@media (min-width:900px){.hero .recq .q{font-size:clamp(28px,min(2.4vw,4.4svh),40px)}.hero .recq .a{font-size:clamp(30px,min(2.7vw,5svh),46px)}.hero .lead{margin-top:1.3em}}
+@media (max-width:899px) and (max-height:720px){.hero .lead{margin-top:.9em;padding-top:.3em}.hero h1 .sig{margin-bottom:.3em}.hero .recq{margin:-.4em auto .6em;gap:0}.hero .recq .q{font-size:19px}.hero .recq .a{font-size:23px}}
+@media (max-width:899px){.hero .copy{padding-top:78px}}
+@media (min-width:900px) and (max-height:760px){.hero .lead{margin-top:.8em;padding-top:.2em}.hero .recq{margin:-.6em auto .6em;gap:0}.hero .recq .q{font-size:22px}.hero .recq .a{font-size:26px}}
+.hero .price .incl-h{display:block;font-weight:700;font-size:.95em;color:#fff;margin-top:.15em}
+
+/* ===== v8 (Maya 25.12): testimonials rise at once, waves move from the first second ===== */
+.lanes:hover .track,.lanes:hover .shot{animation-play-state:running}
+.lane .track{animation-delay:-1.5s}
+.lane:nth-child(2) .track{animation-delay:calc(var(--dur,40s) * -.37)}
+.lane:nth-child(3) .track{animation-delay:calc(var(--dur,40s) * -.71)}
+.swell i{opacity:.55;animation-duration:9s;animation-delay:-3s}
+.swell i+i{opacity:.4;animation-duration:6.5s;animation-delay:-2s}
+.night .swell i{opacity:.32}.night .swell i+i{opacity:.22}
+.hero-bg img{animation:seabreathe 9s ease-in-out -4.5s infinite alternate}
+@keyframes seabreathe{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.05) translate3d(-1%,.6%,0)}}
+.night .hero-bg img{animation:seabreathe 11s ease-in-out -5.5s infinite alternate}
+.water-bg img{animation-duration:12s;animation-delay:-6s}
+/* ===== v25 (Maya 26.12): phone = same layout as desktop, scaled down: film on the left, words on the right, soft edges ===== */
+@media (max-width:899px){
+  .hero:not(.watching){display:block;min-height:max(calc(100svh + 80px),720px)}
+  .hero:not(.watching) .copy{padding-top:26px}
+  .hero:not(.watching) .copy::before{content:"";display:block;position:static;inset:auto;background:none;float:left;z-index:auto;
+    width:calc(50vw - var(--pad) + 2px);height:calc(50vw*1.7778);margin-inline-start:0}
+  .hero:not(.watching) .film{position:absolute;inset:auto;top:26px;left:0;width:50vw;height:calc(50vw*1.7778);aspect-ratio:9/16;z-index:0;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(transparent,#000 9%,#000 84%,transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(transparent,#000 9%,#000 84%,transparent);
+    -webkit-mask-composite:source-in;mask-composite:intersect}
+  .hero:not(.watching) .film video{-webkit-mask-image:radial-gradient(ellipse 76% 72% at 50% 50%,#000 84%,transparent 100%);mask-image:radial-gradient(ellipse 76% 72% at 50% 50%,#000 84%,transparent 100%)}
+  .hero:not(.watching) .bar{top:calc(26px + 50vw*1.7778 - 62px);bottom:auto;left:0;inset-inline-start:auto;inset-inline-end:auto;width:50vw;justify-content:center;z-index:3}
+  .hero:not(.watching) .bar .go{font-size:15px;padding:0 14px;gap:8px;min-height:44px}
+  .hero:not(.watching) .brandmark{font-size:clamp(17px,4.6vw,24px);margin-bottom:.35em}
+  .hero:not(.watching) h1{margin:0}
+  .hero:not(.watching) .ask{font-size:clamp(25px,7vw,36px);line-height:1.06}
+  .hero:not(.watching) .jump{font-size:clamp(23px,6.3vw,32px);line-height:1.04;margin-top:.1em}
+  .hero:not(.watching) h1 .sig{font-size:clamp(17px,4.6vw,23px);margin:.3em 0 0}
+  .hero:not(.watching) .lead{clear:both;font-size:17px;margin-top:10px;margin-bottom:6px}
+  .hero:not(.watching) .when{margin-bottom:12px}
+  .hero.watching .copy::before{display:none}
+}
+/* v26: signature ~60% size, thinner, light shadow, small heart */
+.hero h1 .sig{font-size:clamp(14px,3.6vw,18px);margin:.3em 0 .5em;text-shadow:0 1px 6px #2b254166;opacity:.92}
+.hero h1 .sig .heart{width:.38em;height:.38em;margin-inline-start:.18em;filter:drop-shadow(0 0 2px #2b254166)}
+@media (min-width:900px){.hero h1 .sig{font-size:clamp(19px,min(1.6vw,3svh),26px)}}
+@media (max-width:899px){.hero:not(.watching) h1 .sig{font-size:clamp(13px,3.4vw,16px);margin:.3em 0 0}}
+/* v27: hairline handwriting signature; bio: sentence per line, club line prominent */
+.hero h1 .sig{font-family:"Playpen Thin","Gveret Levin",var(--serif);font-weight:200;text-shadow:0 0 3px #2b2541aa,0 1px 8px #2b254166;opacity:1;-webkit-font-smoothing:antialiased}
+.maya .bio p{text-wrap:balance}
+.maya .bio .tgw.mini{display:inline-block;width:.85em;vertical-align:-.12em;margin:0 .15em}
+.gold-txt{background:linear-gradient(105deg,#8a6420 0%,#c99a3e 22%,#e9c46e 45%,#b07f2c 70%,#8a6420 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#b08433;font-weight:800}
+.maya .bio .gold-line{font-weight:700;font-size:1.12em}
+.maya .bio .bio-club{display:grid;gap:.3em;margin:.2em 0}
+.maya .bio .bio-club strong{font-size:1.45em;font-weight:800;line-height:1.2}
+.maya .bio .bio-club span{line-height:1.5}
+.maya .bio .s{display:block;text-wrap:balance}
+.maya .bio p{text-wrap:initial}
+.maya .bio .bio-club span{text-wrap:balance}
+@media (max-width:899px){.maya .bio .bio-club strong{font-size:1.18em}}
+.offer .note{font-family:"Bellefair TGW","Cormorant Garamond",var(--serif);font-weight:700;letter-spacing:.02em;font-size:clamp(22px,2.1vw,27px);
+  background:linear-gradient(105deg,#b88a3a 0%,#e9c46e 25%,#fff3cf 42%,#f0cf86 55%,#c99a3e 75%,#e9c977 100%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#e9c46e;
+  filter:drop-shadow(0 0 8px #f6dc9a66);animation:goldshine 5s ease-in-out infinite}
+.price .note{color:#b08433;font-weight:700}
+.maya .bio img.tgw.mini{position:static;inset:auto;display:inline-block;width:.85em;height:.85em;max-width:none;object-fit:contain;vertical-align:-.1em;margin:0 .15em;transform:none}
+.maya .bio img.tgw.mini{width:1em;height:1em;filter:saturate(1.6) brightness(.78) contrast(1.5) drop-shadow(0 0 1px #8a6420)}
+.offer .note{font-size:clamp(24px,2.3vw,29px)!important}
+/* v28 (Maya 26.12): phone first screen = ONLY film + title, big; everything else below the fold */
+@media (max-width:899px){
+  .hero:not(.watching){--fw:55vw;--fh:min(calc(55vw*1.7778*1.3),calc(100svh - 36px));--ft:calc((100svh - var(--fh))/2);min-height:0}
+  .hero:not(.watching) .copy{padding-top:var(--ft)}
+  .hero:not(.watching) .copy::before{width:calc(var(--fw) - var(--pad) + 4px);height:var(--fh)}
+  .hero:not(.watching) .film{top:var(--ft);width:var(--fw);height:var(--fh);aspect-ratio:auto}
+  .hero:not(.watching) .film video{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+  .hero:not(.watching) .bar{top:calc(var(--ft) + var(--fh) - 60px);width:var(--fw)}
+  .hero:not(.watching) .brandmark{font-size:clamp(15px,4.4vw,22px);margin:calc(var(--fh)*.06) 0 .5em}
+  .hero:not(.watching) .ask{font-size:clamp(28px,8.6vw,44px);line-height:1.08}
+  .hero:not(.watching) .jump{font-size:clamp(26px,7.8vw,40px);line-height:1.06;margin-top:.25em}
+  .hero:not(.watching) h1 .sig{font-size:clamp(14px,4vw,19px);margin:.5em 0 0}
+  .hero:not(.watching) .lead{margin-top:calc(var(--ft) + 28px)}
+}
+@media (max-width:899px){
+  .hero:not(.watching){--fw:52vw}
+  .hero:not(.watching) .brandmark{font-size:clamp(12px,3.5vw,18px);flex-wrap:nowrap;max-width:100%}
+  .hero:not(.watching) .bar{left:0!important;right:auto!important}
+  .hero:not(.watching) .ask{font-size:clamp(27px,8.2vw,42px)}
+  .hero:not(.watching) .jump{font-size:clamp(25px,7.4vw,38px)}
+}
+@media (max-width:899px){
+  .hero:not(.watching) .copy::before{margin-bottom:calc(var(--ft) + 34px)}
+  .hero:not(.watching) .lead{margin-top:0}
+}
+/* v29 (Maya 26.12): phone first screen full scene (moon sky + animated sea), film fills the height, signature on the film */
+@media (max-width:899px){
+  .hero:not(.watching){--fw:53vw;--ft:max(34px,4.5svh);--fh:min(calc(100svh - var(--ft) - 13svh),calc(53vw*1.7778*1.6));background:#b9b3c8}
+  .hero:not(.watching) .hero-bg{inset:0 0 auto;height:100svh}
+  .hero:not(.watching) .hero-bg img{object-position:50% 100%}
+  .hero:not(.watching)::before{content:"";position:absolute;z-index:-3;inset:calc(100svh - 2px) 0 0;
+    background:url(assets/sky-tall.webp) 50% 100%/260% auto no-repeat,#aaa6bf;filter:saturate(1.05)}
+  .hero:not(.watching)::after{content:"";position:absolute;z-index:-2;left:0;right:0;top:calc(100svh - 60px);height:120px;pointer-events:none;
+    background:linear-gradient(transparent,#c8c0d466 50%,transparent)}
+  .hero:not(.watching) .swell{inset:calc(100svh * .705) 0 0;height:auto}
+  .hero:not(.watching) .copy::before{height:var(--fh);margin-bottom:calc(100svh - var(--ft) - var(--fh) + 26px)}
+  .hero:not(.watching) .film video{object-position:50% 30%}
+  .hero:not(.watching) .brandmark{margin:calc(var(--fh)*.1) 0 .7em}
+  .hero:not(.watching) .ask{font-size:clamp(28px,8.6vw,44px);line-height:1.1}
+  .hero:not(.watching) .jump{font-size:clamp(27px,8vw,41px);line-height:1.08;margin-top:.4em;filter:drop-shadow(0 1px 6px #fff8)}
+  .hero:not(.watching) h1 .sig{position:absolute;z-index:4;margin:0;left:calc(var(--fw)*.34);top:calc(var(--ft) + var(--fh)*.79);
+    transform:rotate(-9deg);transform-origin:0 50%;font-size:clamp(19px,5.4vw,26px);color:#fff;white-space:nowrap;
+    text-shadow:0 0 2px #2b2541cc,0 1px 10px #2b2541aa}
+  .hero:not(.watching) .bar{top:calc(var(--ft) + var(--fh) - 26px)}
+}
+@media (max-width:899px){
+  .hero:not(.watching)::after{display:none}
+  .hero:not(.watching)::before{z-index:-1;top:calc(100svh - 90px);-webkit-mask:linear-gradient(transparent,#000 90px);mask:linear-gradient(transparent,#000 90px)}
+  .hero:not(.watching) h1 .sig{font-size:clamp(16px,4.5vw,22px);left:auto;right:calc(100vw - var(--fw) + 10px);top:calc(var(--ft) + var(--fh)*.78);transform:rotate(-7deg);transform-origin:100% 50%}
+}
+@media (max-width:899px){
+  .hero:not(.watching)::before{background:url(assets/sea-tall.webp) 50% 0/cover no-repeat,#aaa6bf}
+}
+/* v30 (Maya 26.12): phone: brand big top-center, "כן" own bigger line, jump lower, moving sea */
+@media (max-width:899px){
+  .hero:not(.watching){--ft:max(78px,11svh);--fh:min(calc(100svh - var(--ft) - 12svh),calc(53vw*1.7778*1.6))}
+  .hero:not(.watching) .brandmark{position:absolute;top:max(18px,2.6svh);left:0;right:0;margin:0;justify-content:center;font-size:clamp(24px,7.2vw,36px);z-index:3}
+  .hero:not(.watching) .brandmark .tgw{width:1.7em}
+  .hero:not(.watching) h1{padding-top:calc(var(--fh)*.06)}
+  .hero:not(.watching) .ask .kn{display:block;font-size:1.45em;line-height:1;margin:.04em 0 .06em}
+  .hero:not(.watching) .ask .rest{display:block}
+  .hero:not(.watching) .jump{margin-top:calc(var(--fh)*.09)}
+  .hero:not(.watching) .swell{inset:calc(100svh*.68) 0 0;overflow:hidden}
+  .hero:not(.watching) .swell::before{content:"";position:absolute;inset:-6% -10% -40%;background:url(assets/sea-tall.webp) 50% 8%/cover no-repeat;
+    -webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%);animation:seadrift 7s ease-in-out infinite alternate;transform-origin:50% 0}
+  .hero:not(.watching) .swell i{opacity:.7}
+  .hero:not(.watching) .swell i+i{opacity:.55}
+}
+@keyframes seadrift{0%{transform:translate3d(-4%,0,0) scale(1.06,1)}50%{transform:translate3d(0,1.2%,0) scale(1.1,1.05)}100%{transform:translate3d(4%,0,0) scale(1.06,1)}}
+@media (prefers-reduced-motion:reduce){.hero .swell::before{animation:none}}
+@media (max-width:899px){
+  .hero:not(.watching) .brandmark{left:50%;right:auto;width:max-content;transform:translateX(-50%);position:absolute}
+  .hero:not(.watching) .copy{position:static}
+  .hero:not(.watching) .jump{font-size:clamp(24px,7vw,36px);white-space:nowrap}
+  .hero:not(.watching) .jump>span{display:block}
+}
+/* v31 (Maya 26.12): phone: small floating moon fully visible in the night section; hero title + jump a bit lower */
+.night .nmoon{display:none}
+@media (max-width:899px){
+  .night{background:#1f1a38}
+  .night .hero-bg{top:auto;bottom:0;height:auto;inset:auto 0 0}
+  .night .hero-bg img{position:relative;height:auto;width:100%;object-fit:initial;display:block;
+    -webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}
+  .night .hero-bg::after{background:linear-gradient(#1f1a38 0%,#1d1a3300 30%,#1d1a3366 75%,#1d1a33a0)}
+  .night .nmoon{display:block;position:absolute;z-index:-1;width:34vw;max-width:170px;top:46px;left:50%;margin-left:-17vw;
+    filter:drop-shadow(0 0 22px #f7d9c588);animation:nmoonfloat 9s ease-in-out infinite alternate}
+  .night{padding-top:calc(46px + 34vw + 40px)}
+  .hero:not(.watching) h1{padding-top:calc(var(--fh)*.12)}
+  .hero:not(.watching) .jump{margin-top:calc(var(--fh)*.14)}
+}
+@keyframes nmoonfloat{0%{transform:translate3d(0,0,0) scale(1);opacity:.92}50%{transform:translate3d(4px,10px,0) scale(1.04);opacity:1}100%{transform:translate3d(-4px,4px,0) scale(1.02);opacity:.95}}
+@media (prefers-reduced-motion:reduce){.night .nmoon{animation:none}}
+/* v32 (Maya 26.12): phone: "את / קופצת / למים / ואני איתך" stacked; shown 2s, dives into the sea 1s, gone 1s, returns */
+@media (max-width:899px){
+  .hero:not(.watching) .jump .jw{display:block}
+  .hero:not(.watching) .jump{transform-origin:50% 60%;animation:dive 4.6s cubic-bezier(.45,0,.55,1) 1.2s infinite;will-change:transform,opacity,filter}
+}
+@keyframes dive{
+  0%,43%{transform:translate3d(0,0,0) scale(1) rotate(0);opacity:1;filter:none}
+  52%{transform:translate3d(-6vw,-7svh,0) scale(1.06) rotate(-6deg);opacity:1;filter:none}
+  65%{transform:translate3d(-10vw,22svh,0) scale(.35) rotate(8deg);opacity:.55;filter:blur(1px)}
+  68%{transform:translate3d(-10vw,26svh,0) scale(.12) rotate(10deg);opacity:0;filter:blur(3px)}
+  88%{transform:translate3d(0,6px,0) scale(.96);opacity:0;filter:blur(2px)}
+  100%{transform:translate3d(0,0,0) scale(1);opacity:1;filter:none}
+}
+@media (prefers-reduced-motion:reduce){.hero .jump{animation:none!important}}
+/* v33 (Maya 26.12): phone: bigger jump text right under the title; organic staggered dive (3s shown, 2s in the water) with a splash */
+@media (max-width:899px){
+  .hero:not(.watching) .jump{animation:none;margin-top:.35em;line-height:.98;white-space:normal}
+  .hero:not(.watching) .jump .jw{font-size:clamp(40px,12.4vw,62px);line-height:.95}
+  .hero:not(.watching) .jump>span+span{display:block;font-size:clamp(30px,9vw,46px);margin-top:.12em;white-space:nowrap}
+  .hero:not(.watching) .jump .jw,.hero:not(.watching) .jump>span+span{transform-origin:50% 100%;animation:dive2 5.6s 1s infinite both;will-change:transform,opacity,filter}
+  .hero:not(.watching) .jump .jw:nth-child(2){animation-delay:1.07s}
+  .hero:not(.watching) .jump .jw:nth-child(3){animation-delay:1.14s}
+  .hero:not(.watching) .jump>span+span{animation-delay:1.21s}
+  .splash{display:block;position:absolute;z-index:6;width:0;height:0;pointer-events:none}
+  .splash i,.splash b{position:absolute;left:0;top:0;opacity:0;animation:5.6s 1s infinite both}
+  .splash b{width:150px;height:34px;margin:-17px 0 0 -75px;border-radius:50%;border:2px solid #fffffff0;box-shadow:0 0 12px #fff,inset 0 0 10px #ffffffa0;animation-name:ring}
+  .splash b+b{animation-name:ring2;border-width:1.5px}
+  .splash i{width:7px;height:9px;margin:-4px 0 0 -3px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 40% 35%,#fff,#e8f2ff 55%,#b9cde8);box-shadow:0 0 6px #fff;animation-name:drop}
+  .splash i:nth-of-type(1){--dx:-48px;--dy:-70px}.splash i:nth-of-type(2){--dx:-24px;--dy:-98px}.splash i:nth-of-type(3){--dx:0px;--dy:-112px}
+  .splash i:nth-of-type(4){--dx:22px;--dy:-94px}.splash i:nth-of-type(5){--dx:46px;--dy:-66px}.splash i:nth-of-type(6){--dx:-66px;--dy:-38px}
+  .splash i:nth-of-type(7){--dx:64px;--dy:-40px}.splash i:nth-of-type(8){--dx:-10px;--dy:-80px}.splash i:nth-of-type(9){--dx:12px;--dy:-60px}
+  .splash u{position:absolute;left:-42px;top:-60px;width:84px;height:62px;opacity:0;border-radius:50% 50% 8px 8px/90% 90% 10% 10%;
+    background:linear-gradient(#ffffff00,#ffffffcc 70%,#fff);filter:blur(1.5px);transform-origin:50% 100%;animation:crown 5.6s 1s infinite both}
+}
+.splash{display:none}
+@keyframes dive2{
+  0%,52%{transform:translate3d(0,0,0) scale(1) rotate(0);opacity:1;filter:none;animation-timing-function:cubic-bezier(.3,0,.5,1)}
+  55%{transform:translate3d(0,4px,0) scale(1.06,.9) rotate(0);animation-timing-function:cubic-bezier(.2,.7,.4,1)}
+  61%{transform:translate3d(0,-8svh,0) scale(.98,1.06) rotate(-6deg);animation-timing-function:cubic-bezier(.55,0,.9,.5)}
+  69%{transform:translate3d(0,var(--sink,20svh),0) scale(.62,.8) rotate(8deg);opacity:1;filter:none}
+  72%{transform:translate3d(0,calc(var(--sink,20svh) + 3svh),0) scale(.5,.35) rotate(9deg);opacity:0;filter:blur(4px)}
+  88%{transform:translate3d(0,5svh,0) scale(.9);opacity:0;filter:blur(3px);animation-timing-function:cubic-bezier(.2,.7,.3,1)}
+  100%{transform:translate3d(0,0,0) scale(1);opacity:1;filter:none}
+}
+@keyframes ring{0%,68.5%{opacity:0;transform:scale(.15)}70%{opacity:1;transform:scale(.4)}82%{opacity:0;transform:scale(1.5)}100%{opacity:0;transform:scale(1.5)}}
+@keyframes ring2{0%,71%{opacity:0;transform:scale(.15)}73%{opacity:.8;transform:scale(.35)}88%{opacity:0;transform:scale(2)}100%{opacity:0}}
+@keyframes crown{0%,68.5%{opacity:0;transform:scaleY(.1) scaleX(.6)}71%{opacity:.85;transform:scaleY(1) scaleX(1)}76%{opacity:0;transform:scaleY(.4) scaleX(1.4)}100%{opacity:0}}
+@keyframes drop{0%,68.5%{opacity:0;transform:translate(0,0) scale(.6)}70%{opacity:1;transform:translate(calc(var(--dx)*.45),calc(var(--dy)*.7)) scale(1)}
+  73%{opacity:1;transform:translate(calc(var(--dx)*.8),var(--dy)) scale(.9)}78%{opacity:0;transform:translate(var(--dx),calc(var(--dy)*.1 + 20px)) scale(.6)}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.hero .jump *{animation:none!important}.splash{display:none!important}}
+@media (max-width:899px){.hero:not(.watching) .splash{display:block}}
+/* v34 (Maya 26.12): phone: "ניסים" much bigger on its own line, jump text a bit smaller, splash bigger */
+@media (max-width:899px){
+  .hero:not(.watching) .ask .glow{display:block;font-size:1.75em;line-height:1;margin:.02em 0}
+  .hero:not(.watching) .jump .jw{font-size:clamp(34px,10.6vw,54px)}
+  .hero:not(.watching) .jump>span+span{font-size:clamp(26px,7.8vw,40px)}
+  .hero:not(.watching) .splash{transform:scale(1.9)}
+  .hero:not(.watching) .splash b{border-width:2.5px}
+  .hero:not(.watching) .splash i{width:9px;height:12px}
+}
+@media (max-width:899px){.hero:not(.watching) .splash i{width:4px;height:6px;margin:-3px 0 0 -2px;box-shadow:0 0 4px #fff}.hero:not(.watching) .splash u{opacity:0}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="hero" id="top">
+  <picture class="hero-bg"><source media="(min-width:900px)" srcset="assets/sky-wide-nomoon.webp"><img src="assets/sky-tall.webp" alt="" fetchpriority="high"></picture>
+  <img class="moon" src="assets/moon.webp" alt="" aria-hidden="true">
+  <div class="swell" aria-hidden="true"><i></i><i></i></div>
+  <div class="copy">
+    <p class="brandmark"><img class="tgw" src="assets/tgw-logo-gold.png" width="440" height="440" alt="הסמל של מועדון המכשפה הטובה"><span class="gold-name" lang="en" dir="ltr">The Good Witch</span></p>
+    <h1 data-words><span class="ask">למה <em class="glow">ניסים</em> <span class="kn">כן</span> <span class="rest">יכולים לקרות לך?</span></span> <span class="jump"><span><span class="jw">את</span> <span class="jw">קופצת</span> <span class="jw">למים</span></span> <span>ואני איתך</span></span> <span class="sig">המכשפה הטובה שלך<svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.7 4.2 7.1C19.5 16.4 12 21 12 21z"/></svg></span></h1>
+    <p class="lead">לייב בלתי נשכח לקראת 2027</p>
+    <p class="when"><span>יום רביעי, 30.12</span> <span class="sep" aria-hidden="true">|</span> <span>20:30</span> <small>(שעון ישראל)</small></p>
+    <p class="recq"><span class="q">רגע, אבל אם לא תוכלי להיות?</span><span class="a">את מקבלת הקלטה! כן כן!</span></p>
+    <a class="cta dark" href="https://live.payme.io/sale/template/SALE1798-128153VS-X4ZKV8TY-2IU7VVCX">אני רוצה להיות שם <img class="tgw" src="assets/tgw-logo-gold.png" width="440" height="440" alt="" aria-hidden="true"> <i aria-hidden="true">←</i></a>
+    <p class="price">השתתפות בלייב: <b>122 ש״ח בלבד</b> <span class="note">מחיר מיוחד, חד פעמי</span><span class="incl-h">כולל הקלטה של הלייב</span></p>
+  </div>
+  <div class="stage">
+    <div class="film">
+      <video id="film" muted loop playsinline preload="metadata" poster="assets/opening-poster.webp" aria-label="מאיה מסבירה את תרגיל הנס">
+        <source media="(min-width:721px)" src="assets/opening-1080-hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L123.B0"'>
+        <source src="assets/opening-720.mp4" type="video/mp4" media="(max-width:720px)">
+        <source src="assets/opening-1080.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="bar">
+      <button class="go" type="button" aria-label="לחצי לשמוע">
+        <svg class="i-snd" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5v5h4l5 4.5v-14L7 9.5zM15.5 8.6a4.8 4.8 0 0 1 0 6.8l1.3 1.3a6.6 6.6 0 0 0 0-9.4zM18.2 5.9a8.6 8.6 0 0 1 0 12.2l1.3 1.3a10.4 10.4 0 0 0 0-14.8z"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14.5-8.5z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg>
+        <b>לחצי לשמוע</b>
+      </button>
+      <label class="seek"><span class="vh">מיקום בסרטון</span><input type="range" min="0" max="46" step="0.1" value="0"></label>
+      <span class="time" dir="ltr">0:00</span>
+      <button class="mute" type="button" aria-label="סגירת הקול וחזרה לדף">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.3 3.9 3.9 5.3 10.6 12l-6.7 6.7 1.4 1.4 6.7-6.7 6.7 6.7 1.4-1.4-6.7-6.7 6.7-6.7-1.4-1.4-6.7 6.7z"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="water">
+  <div class="water-bg" aria-hidden="true"><img src="assets/under-tall.webp" alt="" loading="lazy"></div>
+
+  <section class="invite">
+    <h2 class="rise gold-h" data-words>סוף סוף, אנחנו נפגשות ללייב בלתי נשכח</h2>
+    <p class="year-line rise">ככה אנחנו נכנסות ל-2027</p>
+    <div class="body rise">
+      <p>השנה כבר הראתה לנו מה קורה כשמבקשות ומשחררות<br>עכשיו נפגשות יחד, בלייב, לפני שהשנה החדשה נפתחת</p>
+      <!-- סלוט פתוח: מה נעשה בלייב, במילים של מאיה -->
+    </div>
+    <p class="leap rise">את לא צריכה להאמין עד הסוף<br>מספיק שתהיי מוכנה לקפוץ</p>
+  </section>
+
+  <section class="story">
+    <h2 class="rise" data-words>איך הכול התחיל: תרגיל הנס</h2>
+    <div class="body rise">
+      <p>הנה רק חלק מההודעות שלכן</p>
+    </div>
+  </section>
+
+  <div class="ticker"><div><p><span>מטורף. זה עבד</span><span>זה עובד אש</span><span>עבד. נס קטן וגשמי אבל משמח</span><span>בנות, זה עובד!</span></p><p aria-hidden="true"><span>מטורף. זה עבד</span><span>זה עובד אש</span><span>עבד. נס קטן וגשמי אבל משמח</span><span>בנות, זה עובד!</span></p><p aria-hidden="true"><span>מטורף. זה עבד</span><span>זה עובד אש</span><span>עבד. נס קטן וגשמי אבל משמח</span><span>בנות, זה עובד!</span></p><p aria-hidden="true"><span>מטורף. זה עבד</span><span>זה עובד אש</span><span>עבד. נס קטן וגשמי אבל משמח</span><span>בנות, זה עובד!</span></p></div></div>
+
+  <section class="voices" aria-labelledby="voices-h">
+    <header>
+      <h2 id="voices-h" class="rise" data-words><em class="glow">הניסים</em> שלכן</h2>
+      <button type="button" class="hold" aria-pressed="false"><span class="hold-on">עצירה</span><span class="hold-off">המשך תנועה</span></button>
+    </header>
+    <div class="river" data-count="9">
+      <ul class="shots" aria-label="9 צילומי מסך של תגובות והודעות">
+        <li class="shot"><img data-src="assets/proof/a3-08.webp" width="720" height="197" alt="תגובה באינסטגרם: בדרך כלל מאוד סקפטי, אבל הפעם הרגשתי שזה נכון עבורי. עשיתי את זה אמש וזה באמת עבד! התקבל סכום לא מבוטל שלא צפיתי!!!! תודה למלאכים ולמאיה" decoding="async"></li>
+        <li class="shot"><img data-src="assets/proof/a1-03.webp" width="720" height="147" alt="תגובה באינסטגרם: אני פה להגיד שעשיתי את זה וקיבלתי אתמול סכום כסף מתנה ❤️" decoding="async"></li>
+        <li class="shot"><img data-src="assets/proof/a1-02.webp" width="720" height="379" alt="תגובה באינסטגרם: הנס הגיע שעה אחרי שראיתי את הסרטון… נמצאה לי אבידה יקרה לליבי" decoding="async"></li>
+        <li class="shot"><img data-src="assets/proof/a1-07.webp" width="720" height="254" alt="תגובה באינסטגרם: עשיתי את זה אתמול וקיבלתי סגירה של לקוחה שהתקשרה לבד לסגור, ובנוסף ליד חדש שהתקשר… תודה לך על הסרטון 🙏🏻" decoding="async"></li>
+        <li class="shot"><img data-src="assets/proof/a2-09.webp" width="720" height="179" alt="תגובה באינסטגרם: קיבלתי תשובה לגבי תאריך החזרה של הבן שלי לארץ 😍 (עד עכשיו היה חוסר ודאות וספק)" decoding="async"></li>
+        <li class="shot"><img data-src="assets/proof/a1-12.webp" width="720" height="147" alt="תגובה באינסטגרם: מטורף. בבוקר נכנס סכום כסף שהגיע מוקדם מהצפוי!!" decoding="async"></li>
+        <li class="shot"><img data-src="assets/proof/a2-08.webp" width="720" height="147" alt="תגובה באינסטגרם: בנות, זה עובד! גם אני עשיתי את הזימון, ובאותו יום נכנס לי כסף שרציתי" decoding="async"></li>
+        <li class="shot"><img data-src="assets/proof/a1-06.webp" width="720" height="147" alt="תגובה באינסטגרם: עבד. נס קטן וגשמי אבל משמח. מצאתי משהו שחיפשתי הרבה זמן :)" decoding="async"></li>
+        <li class="shot"><img data-src="assets/proof/a3-07.webp" width="720" height="200" alt="תגובה באינסטגרם: עשיתי את זה אתמול, ועכשיו, איך שאמרתי את המשפט האחרון, קיבלתי הודעה… הלם!" decoding="async"></li>
+      </ul>
+    </div>
+    <p class="fine">צילומי מסך אמיתיים מאינסטגרם. שמות ותמונות פרופיל טושטשו</p>
+    <div class="cta-row"><a class="cta" href="https://live.payme.io/sale/template/SALE1798-128153VS-X4ZKV8TY-2IU7VVCX">גם אני רוצה נס ב-2027 <img class="tgw" src="assets/tgw-logo-gold.png" width="440" height="440" alt="" aria-hidden="true"> <i aria-hidden="true">←</i></a>
+      <p class="price">השתתפות בלייב: <b>122 ש״ח בלבד</b> <span class="note">מחיר מיוחד, חד פעמי</span></p></div>
+  </section>
+</div>
+
+<section class="maya">
+  <picture><source media="(min-width:900px)" srcset="assets/maya-1400.webp"><img src="assets/maya-800.webp" alt="מאיה שמחי-עטר בחולצה לבנה, באור שקיעה" loading="lazy"></picture>
+  <div class="who">
+    <h2 class="rise" data-words>מאיה שמחי-עטר</h2>
+    <p class="role rise"><span class="gold-name" lang="en" dir="ltr">The Good Witch</span></p>
+    <!-- הטקסט לקוח מהמיילים הקיימים של מאיה (templates/recurring/recording-email-to-buyers.md) -->
+    <div class="bio rise">
+      <!-- מקורות: recording-email-to-buyers.md; האתר thegoodwitchclub.com (About.jsx, masterclassCopy.js ABOUT, courseCopy.js) -->
+      <p><span class="s">אני אמא, נשואה לעפר, ועברנו מהעוטף לקופנגן שבתאילנד.</span></p>
+      <p class="bio-role"><span class="s">אני מתקשרת, נומרולוגית, מאמנת אישית ועסקית, שחקנית, תסריטאית</span></p>
+      <p class="bio-club"><strong>ובעלת <img class="tgw mini" src="assets/tgw-logo-gold.png" width="440" height="440" alt="" aria-hidden="true"><b class="gold-txt">מועדון המכשפה הטובה</b></strong><span>המועדון שמחבר אותך לאלמנט הגבוה שלך, הבית העולמי לאינטואיציה</span></p>
+      <p><span class="s">השליחות שלי היא לחבר נשים לאלמנט הגבוה והמנצח שלהן באמצעות שפת האינטואיציה הגבוהה: תקשור, החוש השישי שלך והמלאכים המלווים שלך.</span></p>
+      <p><span class="s gold-txt gold-line">הכל אפשרי עבורך, וזה הזמן שלך להיזכר בשפה שנולדת איתה.</span></p>
+      <p><span class="s">אני עברתי את המסע הזה לבד, עם המון פחדים, והמטרה שלי היא שלכן יהיה הרבה יותר קל, נעים ומהיר.</span></p>
+      <p><span class="s">ביחד, אנחנו לומדות לשבור מעגלים של בושה וחוסר חופש, ולהסכים להביט בקסם המחודש שבחיים שלך.</span></p>
+      <p><span class="s">מה יקרה בחיים שלך אם תרשי לעצמך להאמין שוב שניסים באמת יכולים לקרות?</span></p>
+      <p><span class="s">הגיע הזמן להתחיל לתת למלאכים לסייע גם לך.</span></p>
+      <p><span class="s">את לא לבד.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="night">
+  <picture class="hero-bg"><source media="(min-width:900px)" srcset="assets/night-wide.webp"><img src="assets/night-tall-nomoon.webp" alt="" loading="lazy"></picture>
+  <img class="moon nmoon" src="assets/moon.webp" alt="" aria-hidden="true" loading="lazy">
+  <div class="swell" aria-hidden="true"><i></i><i></i></div>
+  <div class="facts rise">
+    <p class="date">יום רביעי, 30.12.2026</p>
+    <p>בשעה 20:30 (שעון ישראל)</p>
+    <p class="count" role="timer" aria-live="off"></p>
+    <!-- סלוט פתוח: פלטפורמת הלייב -->
+    <p class="rec"><strong>את מקבלת הקלטה של הלייב</strong></p>
+  </div>
+  <p class="close rise"><span class="gold-he big">2027 מתחילה בבקשה אחת</span><br>נתראה ברביעי</p>
+  <h2 class="plunge"><span data-letters>הניסים מגיעים אלייך</span><span class="mirror" aria-hidden="true">הניסים מגיעים אלייך</span></h2>
+  <div class="offer rise">
+    <img class="tgw offer-seal" src="assets/tgw-logo-gold.png" width="440" height="440" alt="הסמל של מועדון המכשפה הטובה">
+    <p class="name">מאסטרקלאס 2027 | אתגר הניסים</p>
+    <p>לייב, יום רביעי 30.12 בשעה 20:30 (שעון ישראל)</p>
+    <p class="sum">122 ש״ח בלבד</p>
+    <p class="note">מחיר מיוחד, חד פעמי</p>
+    <p class="incl">כולל הקלטה של הלייב</p>
+    <a class="cta" href="https://live.payme.io/sale/template/SALE1798-128153VS-X4ZKV8TY-2IU7VVCX">אני בפנים <img class="tgw" src="assets/tgw-logo-gold.png" width="440" height="440" alt="" aria-hidden="true"> <i aria-hidden="true">←</i></a>
+    <p class="safe">התשלום מאובטח דרך PayMe</p>
+  </div>
+  <p class="seal">הרי זה נעשה, נעשה, נעשה. תודה תודה תודה.</p>
+  <footer><span class="gold-name" lang="en" dir="ltr">The Good Witch</span> · מאיה שמחי-עטר</footer>
+</section>
+</main>
+
+<div class="toast" role="status"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ripple" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".006 .07" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="16"/></filter></svg>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  document.documentElement.classList.add('js');
+
+  /* reveal */
+  const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
+  $$('.rise').forEach(el => seen.observe(el));
+
+  /* sign-up link not set yet: explain instead of opening a broken page */
+  const toast = $('.toast'); let tt;
+  $$('.cta').forEach(a => a.addEventListener('click', e => {
+    if (!a.getAttribute('href').startsWith('{{')) return;
+    e.preventDefault();
+    toast.textContent = 'טיוטה: קישור ההרשמה עוד לא חובר.';
+    toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 3200);
+  }));
+
+  /* opening film: silent loop, or full playback with sound */
+  const hero = $('.hero'), v = $('#film'), go = $('.go'), seek = $('.bar input'), time = $('.time');
+  const thrifty = calm || (navigator.connection && navigator.connection.saveData);
+  let watching = false, visible = true;
+  const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  const label = () => { go.setAttribute('aria-label', !watching ? 'לחצי לשמוע' : v.paused ? 'המשך ניגון' : 'השהיה'); hero.classList.toggle('paused', v.paused); };
+  const quiet = () => { v.muted = true; v.loop = true; if (visible && !thrifty) v.play().catch(() => {}); else v.pause(); };
+  const leave = () => { watching = false; hero.classList.remove('watching'); quiet(); label(); };
+  go.addEventListener('click', () => {
+    if (!watching) {
+      watching = true; hero.classList.add('watching');
+      v.loop = false; v.muted = false; v.volume = 1; v.currentTime = 0;
+      v.play().catch(leave); scrollTo({top: 0, behavior: calm ? 'auto' : 'smooth'});
+    } else v.paused ? v.play().catch(leave) : v.pause();
+    label();
+  });
+  $('.film').addEventListener('click', () => { if (!watching) go.click(); });
+  $('.mute').addEventListener('click', () => { leave(); go.focus({preventScroll: true}); });
+  v.addEventListener('ended', leave);
+  ['play', 'pause'].forEach(n => v.addEventListener(n, label));
+  v.addEventListener('loadedmetadata', () => seek.max = v.duration);
+  v.addEventListener('timeupdate', () => { if (watching) { seek.value = v.currentTime; seek.setAttribute('aria-valuetext', mmss(v.currentTime)); time.textContent = mmss(v.currentTime); } });
+  seek.addEventListener('input', () => { v.currentTime = +seek.value; });
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (!watching) quiet(); else if (!visible) v.pause(); }).observe(v);
+
+  /* autoplay with sound (Maya 25.12): try at once; if the browser blocks sound, start with sound on the first touch/click/key anywhere */
+  const withSound = () => { watching = true; hero.classList.add('watching'); v.loop = false; v.muted = false; v.volume = 1; v.currentTime = 0; label(); return v.play(); };
+  if (!thrifty) {
+    withSound().catch(() => {
+      leave();
+      const evs = ['pointerup', 'touchend', 'click', 'keydown'];
+      const off = () => evs.forEach(n => removeEventListener(n, first, true));
+      const first = e => {
+        if (watching) return off();
+        if (e.target.closest && e.target.closest('.go, .mute, .bar')) return off();
+        withSound().then(off).catch(leave);
+      };
+      evs.forEach(n => addEventListener(n, first, true));
+    });
+  }
+
+  /* testimonials: blurred screenshots float up in lanes like bubbles (1 lane on phones, 2-3 on wider screens) */
+  const river = $('.river'), list = $('.shots'), hold = $('.hold'), shots = $$('.shot');
+  let lanes = null, n = 0, loaded = false;
+  const load = () => { if (loaded) return; loaded = true; $$('img[data-src]', river).forEach(i => { i.src = i.dataset.src; }); };
+  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { load(); o.disconnect(); } }, {rootMargin: '3000px 0px'}).observe(river);
+  const build = () => {
+    const want = innerWidth < 700 ? 1 : innerWidth < 1100 ? 2 : 3;
+    if (calm || want === n) return; n = want;
+    if (lanes) lanes.remove();
+    lanes = document.createElement('div'); lanes.className = 'lanes'; lanes.setAttribute('aria-hidden', 'true');
+    const cols = Array.from({length: n}, () => ({h: 0, items: []}));
+    shots.forEach(s => { const c = cols.reduce((a, b) => b.h < a.h ? b : a); const i = s.querySelector('img'); c.h += +i.getAttribute('height') / +i.getAttribute('width') + .05; c.items.push(s); });
+    cols.forEach(c => {
+      const lane = document.createElement('div'), track = document.createElement('div'); lane.className = 'lane'; track.className = 'track';
+      for (let k = 0; k < 2; k++) c.items.forEach(s => { const x = s.cloneNode(true); const i = x.querySelector('img'); i.alt = ''; if (loaded) i.src = i.dataset.src; track.append(x); });
+      lane.append(track); lanes.append(lane);
+    });
+    river.append(lanes); river.classList.add('flow');
+    /* v8 (Maya 25.12): ~46px per second, moving from the first frame, no pause between loops */
+    $$('.track', lanes).forEach(tr => tr.style.setProperty('--dur', Math.max(18, Math.round(tr.offsetHeight / 2 / 46)) + 's'));
+    lanes.classList.toggle('held', hold.getAttribute('aria-pressed') === 'true');
+  };
+  if (calm) hold.hidden = true;
+  hold.addEventListener('click', () => { const on = hold.getAttribute('aria-pressed') !== 'true'; hold.setAttribute('aria-pressed', on); if (lanes) lanes.classList.toggle('held', on); });
+  build(); addEventListener('resize', build);
+
+  /* letters (eyebrow, closing line): split per letter, keep spaces */
+  $$('[data-letters]').forEach(h => {
+    const txt = h.textContent.trim(); h.setAttribute('aria-label', txt); h.textContent = ''; const box = document.createElement('span'); h.append(box);
+    let i = 0;
+    txt.split(/(\s+)/).forEach(part => {
+      if (!part) return;
+      if (/^\s+$/.test(part)) { box.append(' '); return; }
+      const word = document.createElement('span'); word.className = 'lw';
+      [...part].forEach(ch => { const s = document.createElement('span'); s.className = 'l'; s.setAttribute('aria-hidden', 'true'); s.style.setProperty('--i', i++); s.textContent = ch; word.append(s); });
+      box.append(word);
+    });
+    if (!calm) new IntersectionObserver(([e], o) => { if (e.isIntersecting) { h.classList.add('in'); setTimeout(() => h.classList.add('breeze'), 2200 + txt.length * 55); o.disconnect(); } }).observe(h);
+    else h.classList.add('in');
+  });
+  /* a breeze passes through a heading after its words have landed */
+  const breeze = h => { if (!calm && !h.classList.contains('breeze')) setTimeout(() => h.classList.add('breeze'), 2000 + h.querySelectorAll('.w').length * 95); };
+  new MutationObserver(ms => ms.forEach(m => { if (m.target.matches('[data-words].in')) breeze(m.target); })).observe(document.querySelector('main'), {subtree: true, attributes: true, attributeFilter: ['class']});
+
+  /* headline words appear one by one */
+  $$('[data-words]').forEach(h => {
+    let i = 0;
+    const walk = el => [...el.childNodes].forEach(nd => {
+      if (nd.nodeType === 3) {
+        const parts = nd.textContent.split(/(\s+)/); const f = document.createDocumentFragment();
+        parts.forEach(p => { if (!p) return; if (/^\s+$/.test(p)) return f.append(p); const s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = p; f.append(s); });
+        nd.replaceWith(f);
+      } else if (nd.matches('em')) { nd.classList.add('w'); nd.style.setProperty('--i', i++); }
+      else walk(nd);
+    });
+    walk(h);
+    if (!h.classList.contains('rise')) requestAnimationFrame(() => requestAnimationFrame(() => h.classList.add('in')));
+  });
+
+  /* time left until the live: Wed 30.12.2026 20:30 Israel (UTC+2) */
+  const start = Date.parse('2026-12-30T20:30:00+02:00'), count = $('.count');
+  const unit = (n, one, many) => n === 1 ? one : n + ' ' + many;
+  const left = () => {
+    const m = Math.floor((start - Date.now()) / 6e4);
+    if (m < 1) { count.hidden = true; return; }
+    const d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), p = [];
+    if (d) p.push(unit(d, 'יום', 'ימים'));
+    if (h) p.push(unit(h, 'שעה', 'שעות'));
+    if (!d) p.push(unit(m % 60, 'דקה', 'דקות'));
+    count.textContent = 'עוד ' + p.join(' ו-').replace('ו-שעה', 'ושעה').replace('ו-דקה', 'ודקה');
+  };
+  left(); setInterval(left, 3e4);
+
+  /* glints on the water */
+  if (!calm) $$('.glints').forEach(cv => {
+    const g = cv.getContext('2d'), tints = ['255,255,255', '255,214,196', '220,205,255', '190,235,235'];
+    let w, h, pts = [], on = false, last = 0;
+    const size = () => { const r = Math.min(devicePixelRatio, 2); w = cv.clientWidth; h = cv.clientHeight; cv.width = w * r; cv.height = h * r; g.setTransform(r, 0, 0, r, 0, 0);
+      pts = Array.from({length: Math.min(70, Math.round(w / 9))}, () => { const y = Math.random() ** .8; return {x: Math.random() * w, y: y * h, s: 1.2 + y * 3.4, p: Math.random() * 6.3, v: .6 + Math.random() * 1.3, c: tints[Math.random() * 4 | 0]}; }); };
+    const draw = t => {
+      if (!on) return; requestAnimationFrame(draw);
+      if (t - last < 33) return; last = t; g.clearRect(0, 0, w, h);
+      for (const q of pts) { const a = Math.max(0, Math.sin(t / 1000 * q.v + q.p)) ** 6; if (a < .03) continue; const s = q.s * (1 + a);
+        g.fillStyle = `rgba(${q.c},${a})`; g.beginPath(); g.moveTo(q.x, q.y - s * 1.6); g.quadraticCurveTo(q.x, q.y, q.x + s * 1.6, q.y); g.quadraticCurveTo(q.x, q.y, q.x, q.y + s * 1.6); g.quadraticCurveTo(q.x, q.y, q.x - s * 1.6, q.y); g.quadraticCurveTo(q.x, q.y, q.x, q.y - s * 1.6); g.fill(); }
+    };
+    size(); addEventListener('resize', size); on = true; requestAnimationFrame(draw);
+    new IntersectionObserver(([e]) => { const was = on; on = e.isIntersecting; if (on && !was) requestAnimationFrame(draw); }).observe(cv);
+  });
+})();
+
+/* v33 splash: sits where the dive meets the sea (phone) */
+(() => {
+  const hero = document.querySelector('.hero'), jump = hero && hero.querySelector('.jump');
+  if (!jump) return;
+  const sp = document.createElement('span'); sp.className = 'splash'; sp.setAttribute('aria-hidden', 'true');
+  sp.innerHTML = '<u></u><b></b><b></b>' + '<i></i>'.repeat(9); hero.appendChild(sp);
+  const place = () => {
+    if (innerWidth > 899) return;
+    const hr = hero.getBoundingClientRect(), lines = jump.querySelectorAll('.jw, :scope > span + span');
+    if (!lines.length) return;
+    const r = jump.getBoundingClientRect(), vh = innerHeight;
+    const water = Math.min(vh * .9, Math.max(r.bottom + vh * .05, vh * .84));           /* entry point on the sea */
+    lines.forEach(l => { const lr = l.getBoundingClientRect(); l.style.setProperty('--sink', Math.max(40, water - lr.bottom + 6) + 'px'); });
+    const rg = document.createRange(); rg.selectNodeContents(lines[1]); const tr = rg.getBoundingClientRect(); sp.style.left = (tr.left + tr.width / 2 - hr.left) + 'px';
+    sp.style.top = (water - hr.top + scrollY * 0) + 'px';
+  };
+  place(); addEventListener('resize', place); document.fonts && document.fonts.ready.then(place); setTimeout(place, 1500);
+})();
+</script>
+</body>
+</html>
