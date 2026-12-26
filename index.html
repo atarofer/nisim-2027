@@ -810,6 +810,8 @@ footer .gold-name{font-size:1.25em}
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  /* Maya 26.12: every open starts at the top with the film on the side (no restored scroll position) */
+  if (!location.hash) { try { history.scrollRestoration = 'manual'; } catch (e) {} scrollTo(0, 0); addEventListener('pageshow', () => scrollTo(0, 0)); }
   document.documentElement.classList.add('js');
 
   /* reveal */
