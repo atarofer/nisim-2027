@@ -666,6 +666,11 @@ footer .gold-name{font-size:1.25em}
 /* v45 (Maya 26.12): finally heading higher, 3 lines */
 .invite{padding-top:clamp(12px,3vw,70px)!important}
 .fin .nw{white-space:nowrap}
+/* v47 (Maya 28.12): Instagram button after the leap line */
+.ig-follow{display:inline-flex;align-items:center;gap:.55em;padding:.7em 1.5em;border-radius:999px;border:1px solid #e9c98a;color:#fff;background:#ffffff14;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:clamp(17px,1.4vw,21px);text-decoration:none;box-shadow:0 0 26px -8px #e9c98a99;transition:background .3s,transform .3s}
+.ig-follow svg{width:1.35em;height:1.35em;color:#e9c98a}
+.ig-follow:hover,.ig-follow:focus-visible{background:#e9c98a2e;transform:translateY(-2px)}
+@media (min-width:900px){.invite .ig-follow{grid-column:1/-1;justify-self:center}}
 </style>
 </head>
 <body>
@@ -719,6 +724,10 @@ footer .gold-name{font-size:1.25em}
       <!-- סלוט פתוח: מה נעשה בלייב, במילים של מאיה -->
     </div>
     <p class="leap rise">את לא צריכה להאמין עד הסוף<br>מספיק שתהיי מוכנה לקפוץ</p>
+    <a class="ig-follow rise" href="https://www.instagram.com/mayasimchi_the.good.witch/" target="_blank" rel="noopener" aria-label="לאינסטגרם של מאיה">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+      <span>בואי אליי לאינסטגרם</span><i aria-hidden="true">←</i>
+    </a>
   </section>
 
   <section class="story">
