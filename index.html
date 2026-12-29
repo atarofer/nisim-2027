@@ -991,5 +991,18 @@ footer .gold-name{font-size:1.25em}
   place(); addEventListener('resize', place); document.fonts && document.fonts.ready.then(place); setTimeout(place, 1500);
 })();
 </script>
+<script>
+/* מקור הרשמה (t_1537a0d8): מעביר utm_* ו-fbclid מהכתובת אל קישורי ההרשמה, כדי שדף ההרשמה ישמור מאיפה הגיעה. נכשל בשקט: הקישורים נשארים כמו שהם. */
+(function(){try{
+  var q=new URLSearchParams(location.search),keep=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'],add=new URLSearchParams();
+  keep.forEach(function(k){var v=q.get(k);if(v)add.set(k,v.slice(0,200));});
+  var r='';try{r=document.referrer?new URL(document.referrer).host:'';}catch(e){}
+  if(r&&r.indexOf('thegoodwitchclub.com')<0)add.set('lref',r.slice(0,100));
+  var s=add.toString();if(!s)return;
+  document.querySelectorAll('a[href*="thegoodwitchclub.com/join/"]').forEach(function(a){
+    try{var u=new URL(a.href);add.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v);});a.href=u.toString();}catch(e){}
+  });
+}catch(e){}})();
+</script>
 </body>
 </html>
